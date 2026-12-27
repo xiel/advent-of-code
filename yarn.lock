@@ -2899,7 +2899,7 @@ __metadata:
     "@typescript-eslint/eslint-plugin": 7.18.0
     "@typescript-eslint/parser": 7.18.0
     babel-jest: 29.7.0
-    canvas: 3.2.3
+    canvas: 3.2.5
     eslint: 8.57.1
     eslint-config-prettier: 10.1.9
     jest: 28.1.3
@@ -3443,14 +3443,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"canvas@npm:3.2.3":
-  version: 3.2.3
-  resolution: "canvas@npm:3.2.3"
+"canvas@npm:3.2.5":
+  version: 3.2.5
+  resolution: "canvas@npm:3.2.5"
   dependencies:
     node-addon-api: ^7.0.0
     node-gyp: latest
     prebuild-install: ^7.1.3
-  checksum: 851952a0200615b05db2bdc9622576647d8aa2d178497b5ee7ca9262cac3b640c80706b6b7a356274ee28a046a5b3d65349f3a454e0a871eadd23ba280518c5e
+  checksum: fdc0135319f7cb073a67bc79bfcf3b013e99ee177ffd0fabc2cbccdf290aa9a34bd016ac3ef42fdf49e294d5fe86cb7714b32028497ab454ec0576d4c052c2ae
   languageName: node
   linkType: hard
 
